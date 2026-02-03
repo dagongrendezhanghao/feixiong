@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>轻阅 - 小型阅读软件</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div>
+          <h1>轻阅</h1>
+          <p>专注、轻量、随时阅读</p>
+        </div>
+        <div class="actions">
+          <label class="search">
+            <span>搜索</span>
+            <input id="searchInput" type="search" placeholder="输入标题或关键词" />
+          </label>
+          <button id="themeToggle" class="ghost">切换夜间</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <aside class="library">
+          <div class="library-head">
+            <h2>书架</h2>
+            <span id="countBadge" class="badge"></span>
+          </div>
+          <ul id="articleList" class="article-list"></ul>
+        </aside>
+
+        <section class="reader">
+          <div class="reader-meta">
+            <div>
+              <h2 id="articleTitle"></h2>
+              <p id="articleSubtitle"></p>
+            </div>
+            <div class="reader-stats">
+              <div>
+                <span>预计阅读</span>
+                <strong id="readingTime"></strong>
+              </div>
+              <div>
+                <span>章节</span>
+                <strong id="chapterCount"></strong>
+              </div>
+            </div>
+          </div>
+          <div id="articleBody" class="reader-body"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>轻阅 · 你的私人阅读空间</span>
+        <span id="statusText"></span>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
